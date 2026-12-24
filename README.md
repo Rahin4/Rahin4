@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Rahin4/Rahin4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ataharul Islam Rahin
 
-Here are some ideas to get you started:
+### Economics · AI · Data · Software
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I explore how technology and institutions shape economic outcomes—and build useful tools along the way.
+
+[![Portfolio](https://img.shields.io/badge/Visit_my-Portfolio-2457F5?style=for-the-badge)](https://rahin4.github.io/)
+
+</div>
+
+---
+
+## Selected projects
+
+| Project | A closer look |
+| --- | --- |
+| [Sisme](https://rahin4.github.io/sisme/) | A personal music player with search, favorites, and playback controls. |
+| [Education &amp; Economic Growth](https://github.com/Rahin4/rethinking) | Research on skill composition, institutional quality, and economic growth across economies. |
+| [Renewable Energy &amp; Grid Efficiency](https://github.com/Rahin4/Renewable-Energy-Integration-and-Energy-System-Efficiency) | Panel-data analysis of renewable energy integration and electricity grid losses. |
+| [AI Adoption &amp; Employment](https://github.com/Rahin4/Ai-Adoption-and-Job-replacement-Study) | Exploring the relationship between AI adoption and employment outcomes. |
+| [Data Analysis](https://github.com/Rahin4/data-analysis) | Exploratory analysis and practical data science notebooks. |
+| [Coaching App](https://github.com/Rahin4/Coaching_app) | A Python project for coaching workflows and practice activities. |
+
+## Areas I care about
+
+`Applied economics` &nbsp; `AI & labor markets` &nbsp; `Econometrics` &nbsp; `Energy` &nbsp; `Data-driven policy`
+
+## Tools in my toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Stata](https://img.shields.io/badge/Stata-1A5F91?style=flat-square)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)

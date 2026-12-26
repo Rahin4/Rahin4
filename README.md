@@ -22,11 +22,12 @@ I explore how technology and institutions shape economic outcomes—and build us
 | [AI Adoption &amp; Employment](https://github.com/Rahin4/Ai-Adoption-and-Job-replacement-Study) | Exploring the relationship between AI adoption and employment outcomes. |
 | [Data Analysis](https://github.com/Rahin4/data-analysis) | Exploratory analysis and practical data science notebooks. |
 | [Tuhin Site](https://tuhin-site.vercel.app) | A portfolio and CMS for a Meta Ads and SEO specialist. |
-| [WorldLens](https://rahin4.github.io/) | Interactive economic, energy, climate, health, and poverty data for ~235 economies. |
+| [WorldLens](https://worldlens-37m.pages.dev/) | Interactive economic, energy, climate, health, and poverty data for ~235 economies. |
 
 ## Areas I care about
 
-`Applied economics` &nbsp; `AI & labor markets` &nbsp; `Econometrics` &nbsp; `Energy` &nbsp; `Data-driven policy`
+`Applied economics` &nbsp; `AI & labor markets` &nbsp; `Econometrics` &nbsp; `Energy` &nbsp; `Data-driven policy`&nbsp; `Renewable Energy`
+&nbsp; `Software Development` &nbsp; `Technology`
 
 ## Tools in my toolkit
 

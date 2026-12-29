@@ -19,6 +19,7 @@ I explore how technology and institutions shape economic outcomes—and build us
 | [Sisme](https://rahin4.github.io/sisme/) | A personal music player with search, favorites, and playback controls. |
 | [Education &amp; Economic Growth](https://github.com/Rahin4/rethinking) | Research on skill composition, institutional quality, and economic growth across economies. |
 | [Renewable Energy &amp; Grid Efficiency](https://github.com/Rahin4/Renewable-Energy-Integration-and-Energy-System-Efficiency) | Panel-data analysis of renewable energy integration and electricity grid losses. |
+| [Electricity System Decarbonization](https://github.com/Rahin4/Electricity-System-Decarbonization) | Technology-specific evidence on clean electricity and carbon emissions across 38 OECD economies (2000–2023). |
 | [AI Adoption &amp; Employment](https://github.com/Rahin4/Ai-Adoption-and-Job-replacement-Study) | Exploring the relationship between AI adoption and employment outcomes. |
 | [Data Analysis](https://github.com/Rahin4/data-analysis) | Exploratory analysis and practical data science notebooks. |
 | [Tuhin Site](https://tuhin-site.vercel.app) | A portfolio and CMS for a Meta Ads and SEO specialist. |

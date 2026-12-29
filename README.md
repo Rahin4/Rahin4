@@ -4,7 +4,7 @@
 
 ### Economics · AI · Data · Software
 
-I explore how technology and institutions shape economic outcomes—and build useful tools along the way.
+I explore and build reproducible research and practical software solutions across Economics, AI, Development and Computer Systems.
 
 [![Portfolio](https://img.shields.io/badge/Visit_my-Portfolio-2457F5?style=for-the-badge)](https://rahin4.github.io/)
 
